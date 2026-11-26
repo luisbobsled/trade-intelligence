@@ -158,6 +158,6 @@ End-to-end commercial analytics platform for trade marketing: weekly demand fore
 ---
 
 Feito por **Luis Filipe Seixas de Souza** — estudante de Inteligência Artificial (UNIMAR) e profissional de Marketing e Trade Marketing.
-[LinkedIn](https://www.linkedin.com/in/luis-filipe-seixas-de-souza-3942562b6) · [GitHub](https://github.com/luisbobsled)
+[LinkedIn](https://www.linkedin.com/in/luisseixasdesouza/) · [GitHub](https://github.com/luisbobsled)
 
 > Todos os dados são sintéticos. A "Ingrevia Ingredientes" é uma empresa fictícia.
